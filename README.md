@@ -1,16 +1,16 @@
-## Hi there 👋
 
-<!--
-**martinmmiranda94-lgtm/martinmmiranda94-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Martín Miranda
 
-Here are some ideas to get you started:
+Estudiante de Desarrollo de Software en Salta, Argentina.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Estoy aprendiendo y haciendo proyectos con Python, SQL y Kotlin. Me gusta más la parte de datos y lógica que el diseño, por eso la mayoría de mis repos van por ese lado.
+
+Tecnologías: Python, SQL, Kotlin, Git
+
+Proyectos:
+- devfolio-proyecto-upso: mi portfolio
+- spotify-knn-clasificacion: clasificación de canciones usando KNN
+- casino-ruleta-kotlin: ruleta hecha en Kotlin
+
+Contacto: mirandamartinmiguel@gmail.com
+LinkedIn: https://www.linkedin.com/in/martin-miguel-miranda-a930a7251
