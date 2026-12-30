@@ -1,6 +1,6 @@
 # Martín Miranda
 
-Técnico en Desarrollo de Software, de Salta, Argentina.
+Técnico en Tecnologías de Programación | UPSO, de Salta, Argentina.
 
 Hago proyectos con Python, SQL y Kotlin. Me gusta más la parte de datos y lógica que el diseño, por eso la mayoría de mis repos van por ese lado.
 
