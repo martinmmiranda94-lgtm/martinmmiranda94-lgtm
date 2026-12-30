@@ -1,9 +1,8 @@
-
 # Martín Miranda
 
-Estudiante de Desarrollo de Software en Salta, Argentina.
+Técnico en Desarrollo de Software, de Salta, Argentina.
 
-Estoy aprendiendo y haciendo proyectos con Python, SQL y Kotlin. Me gusta más la parte de datos y lógica que el diseño, por eso la mayoría de mis repos van por ese lado.
+Hago proyectos con Python, SQL y Kotlin. Me gusta más la parte de datos y lógica que el diseño, por eso la mayoría de mis repos van por ese lado.
 
 Tecnologías: Python, SQL, Kotlin, Git
 
