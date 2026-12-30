@@ -11,5 +11,5 @@ Proyectos:
 - spotify-knn-clasificacion: clasificación de canciones usando KNN
 - casino-ruleta-kotlin: ruleta hecha en Kotlin
 
-Contacto: mirandamartinmiguel@gmail.com
+Contacto: martinmmiranda94@gmail.com
 LinkedIn: https://www.linkedin.com/in/martin-miguel-miranda-a930a7251
